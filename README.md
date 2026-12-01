@@ -6,4 +6,5 @@
 
 [![Simply-huMAN GitHub stats](https://mygitstats.dev/api/card/simply-human)](https://mygitstats.dev/u/simply-human)
 
+[![My 2026 GitHub Wrapped](https://mygitstats.dev/api/wrapped/simply-human/2026/image?chapter=finale&format=social)](https://mygitstats.dev/wrapped/simply-human/2026)
 
